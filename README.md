@@ -99,12 +99,7 @@ $$
 
 Consequently, the interlayer potential becomes the analytical Coulomb interaction
 
-$$
-V_{\mathrm{C}}(r,h)
-=
--\frac{e^2}{4\pi\varepsilon_0}
-\frac{1}{\sqrt{r^2+h^2}}.
-$$
+$$V_{\mathrm{C}}(r,h)=-\frac{e^2}{4\pi\varepsilon_0}\frac{1}{\sqrt{r^2+h^2}}$$
 
 The MATLAB script compares the numerical result with this analytical expression and reports the maximum absolute error.
 

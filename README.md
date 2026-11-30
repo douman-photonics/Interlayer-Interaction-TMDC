@@ -64,7 +64,11 @@ The simulation compares four interaction potentials:
 1. **Blue solid line:** Interlayer potential with equal polarizabilities, \(\chi_{2D}^{b}=\chi_{2D}^{t}=8\ \mathrm{nm}\).
 2. **Red dashed line:** Interlayer potential with asymmetric polarizabilities, \(\chi_{2D}^{b}=8\ \mathrm{nm}\) and \(\chi_{2D}^{t}=0\).
 3. **Green dash-dotted line:** Simplified single-sheet approximation with \(\chi_{2D}^{b}=\chi_{2D}^{t}=2\ \mathrm{nm}\). This is an approximate representation and not a full multilayer chalcogen-layer calculation.
-4. **Black dotted line:** Intralayer Rytova-Keldysh potential evaluated at the effective separation \(r_{\mathrm{eff}}=\sqrt{r^2+h^2}\).
+4. **Black dotted line:** Intralayer Rytova-Keldysh potential evaluated at the effective separation
+
+$$
+r_{\mathrm{eff}}=\sqrt{r^2+h^2}.
+$$
 
 The intralayer Rytova-Keldysh potential is calculated using
 

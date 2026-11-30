@@ -19,9 +19,8 @@ V_{\mathrm{inter}}(r,h)
 =
 -\frac{e^2}{4\pi\varepsilon_0}
 \int_0^\infty
-\frac{J_0(qr)}
-{\varepsilon(q)}
-\,dq,
+\frac{J_0(qr)}{\varepsilon(q)}
+\,dq
 $$
 
 where \(r\) is the in-plane electron-hole separation, \(h\) is the interlayer distance, \(J_0\) is the zeroth-order Bessel function of the first kind, and \(\varepsilon(q)\) is the effective dielectric function.

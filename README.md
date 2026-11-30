@@ -130,10 +130,11 @@ The generated files are saved in the `Results` directory:
 - `Interlayer_Potential_Fig2a.png` — high-resolution plot (300 dpi).
 ## Author
 
-**Douman**
+**Douman**  
+PhD Student in Photonics  
+University of Tabriz
 
-M.Sc. in Photonics  
-Research Interests: Photonic Crystals, Computational Photonics, Numerical Electromagnetics, and Optical Physics.
+Research Interests: Photonic Crystals, Nonlinear Optics, Excitonic Physics, and Scientific Computing.
 
 ## Reference
 

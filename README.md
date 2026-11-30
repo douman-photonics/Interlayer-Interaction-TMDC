@@ -119,7 +119,7 @@ The simulation calculates the interaction potentials, generates the comparison p
 
 ## Simulation Result
 
-![Interlayer Interaction Potential](./Results/Interlayer_Potential_Fig2a.png)
+![Interlayer Interaction Potential](./Result/Interlayer_Potential_Fig2a.png)
 
 ## Output
 

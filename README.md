@@ -119,14 +119,13 @@ The simulation calculates the interaction potentials, generates the comparison p
 
 ## Simulation Result
 
-![Interlayer Interaction Potential](Results/Interlayer_Potential_Fig2a.png)
+![Interlayer Interaction Potential](./Results/Interlayer_Potential_Fig2a.png)
 
 ## Output
 
 The generated files are saved in the `Results` directory:
 
 - `Interlayer_Potential_Fig2a.png` — high-resolution plot (300 dpi).
-- `Interlayer_Potential_Fig2a.fig` — editable MATLAB figure.
 
 ## Reference
 

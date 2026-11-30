@@ -15,7 +15,7 @@ DOI: https://doi.org/10.1103/PhysRevB.98.115104
 The interlayer electron-hole interaction potential is calculated using
 
 $$
-V_{\mathrm{C}}(r,h) =
+V_{\mathrm{C}}(r,h)=
 -\frac{e^2}{4\pi\varepsilon_0}
 \frac{1}{\sqrt{r^2+h^2}}
 $$
@@ -70,8 +70,7 @@ $$
 The intralayer Rytova-Keldysh potential is calculated using
 
 $$
-V_{\mathrm{RK}}(r_{\mathrm{eff}})
-=
+V_{\mathrm{RK}}(r_{\mathrm{eff}}) =
 -\frac{\pi e^2}{8\pi\varepsilon_0\kappa r_0}
 \left[
 H_0\left(\frac{r_{\mathrm{eff}}}{r_0}\right)

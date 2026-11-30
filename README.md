@@ -15,12 +15,9 @@ DOI: https://doi.org/10.1103/PhysRevB.98.115104
 The interlayer electron-hole interaction potential is calculated using
 
 $$
-V_{\mathrm{inter}}(r,h)
-=
+V_{\mathrm{C}}(r,h) =
 -\frac{e^2}{4\pi\varepsilon_0}
-\int_0^\infty
-\frac{J_0(qr)}{\varepsilon(q)}
-\,dq
+\frac{1}{\sqrt{r^2+h^2}}
 $$
 
 where \(r\) is the in-plane electron-hole separation, \(h\) is the interlayer distance, \(J_0\) is the zeroth-order Bessel function of the first kind, and \(\varepsilon(q)\) is the effective dielectric function.

@@ -69,15 +69,7 @@ $$
 
 The intralayer Rytova-Keldysh potential is calculated using
 
-$$
-V_{\mathrm{RK}}(r_{\mathrm{eff}}) =
--\frac{\pi e^2}{8\pi\varepsilon_0\kappa r_0}
-\left[
-H_0\left(\frac{r_{\mathrm{eff}}}{r_0}\right)
--
-Y_0\left(\frac{r_{\mathrm{eff}}}{r_0}\right)
-\right],
-$$
+$$V_{\mathrm{RK}}(r_{\mathrm{eff}})=-\frac{\pi e^2}{8\pi\varepsilon_0\kappa r_0}\left[H_0\left(\frac{r_{\mathrm{eff}}}{r_0}\right)-Y_0\left(\frac{r_{\mathrm{eff}}}{r_0}\right)\right]$$
 
 where \(H_0\) and \(Y_0\) are the zeroth-order Struve and Bessel functions of the second kind, respectively, and
 

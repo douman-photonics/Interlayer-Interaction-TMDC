@@ -126,6 +126,12 @@ The simulation calculates the interaction potentials, generates the comparison p
 The generated files are saved in the `Results` directory:
 
 - `Interlayer_Potential_Fig2a.png` — high-resolution plot (300 dpi).
+## Author
+
+**Douman**
+
+M.Sc. in Photonics  
+Research Interests: Photonic Crystals, Computational Photonics, Numerical Electromagnetics, and Optical Physics.
 
 ## Reference
 

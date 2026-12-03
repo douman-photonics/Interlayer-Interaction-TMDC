@@ -138,6 +138,6 @@ Research Interests: Photonic Crystals, Nonlinear Optics, Excitonic Physics, and 
 
 ## Reference
 
-Van der Donck, M., and Peeters, F. M. (2018). *Interlayer excitons in transition metal dichalcogenide heterostructures*. Physical Review B, **98**, 115104.
+$$Van der Donck, M., and Peeters, F. M. (2018). *Interlayer excitons in transition metal dichalcogenide heterostructures*. Physical Review B, **98**, 115104$$.
 
 https://doi.org/10.1103/PhysRevB.98.115104
